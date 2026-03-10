@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+build/
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+~*
+.cache/
+coverage/
+client/dist/
